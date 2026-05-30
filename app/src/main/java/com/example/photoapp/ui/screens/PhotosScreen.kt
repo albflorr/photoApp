@@ -29,7 +29,7 @@ fun PhotosScreen(viewModel: PexelsViewModel) {
   val photos by viewModel.photos.collectAsState()
 
   LaunchedEffect(Unit) {
-    viewModel.loadCurated()
+    viewModel.refresh()
   }
 
   LazyColumn( modifier = Modifier

@@ -10,4 +10,3 @@ data class Source(
   val landscape: String,
   val tiny: String
 )
-
